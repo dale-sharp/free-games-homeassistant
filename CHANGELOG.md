@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.8] - 2026-12-01
+
+### Added
+
+- An "AI use" section in the README describing how AI is used in development.
+
+### Changed
+
+- Bumped development dependencies and `uv.lock`: `ruff` 0.17.4 → 0.17.6, `ty` 0.0.99 → 0.0.112 and
+  `josepy` 2.2.0 → 2.3.0. The minimum versions of `ruff` and `ty` in `pyproject.toml` were raised to
+  match. Supersedes Dependabot PRs #142, #143, #144, #147 and #148.
+- Renamed the ty rule `invalid-property-type-override` to its new name,
+  `incompatible-property-override`, in `pyproject.toml` (still set to `ignore`; see #126).
+- Bumped GitHub Action pins: `astral-sh/setup-uv` v10.3.3 → v10.4.0 and the
+  `home-assistant/actions/hassfest` master HEAD. Supersedes #145 and #146.
+
+---
+
 ## [1.0.7] - 2026-11-19
 
 ### Changed
