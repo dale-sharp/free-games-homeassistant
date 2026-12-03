@@ -11,7 +11,7 @@ dev = [
     "ruff>=0.17.6",
     "josepy",
     "beautifulsoup4>=4.12.0",
-    "lxml>=6.1.3",
+    "lxml>=6.2.1",
     "ty>=0.0.112",
 ]
 
